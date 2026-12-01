@@ -1,1 +1,1 @@
-print("Hello from Jenkins!")
+print("Auto build works!")

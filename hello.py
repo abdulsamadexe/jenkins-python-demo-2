@@ -1,1 +1,1 @@
-print("Auto build works!")
+print("Elastic IP works!")
